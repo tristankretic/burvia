@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://tristankretic.github.io/burvia/sitemap.xml
+
